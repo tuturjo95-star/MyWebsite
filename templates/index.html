@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operation Sorry Nagin 🐍💕</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="snake">🐍</div>
+
+        <h1>Operation Sorry Nagin!</h1>
+
+        <p class="subtitle">
+            An important message for a special person 💗
+        </p>
+
+        <div class="card">
+
+            <h2 id="message-title">Hey Nagin! 😂</h2>
+
+            <p id="message-text">
+                রাগ করে আছো নাকি?
+                একটু নিচে তাকাও, তোমার জন্য Surprise আছে!
+            </p>
+
+            <div class="emoji" id="message-emoji">🥺💕</div>
+
+            <button id="next-btn" onclick="nextSurprise()">
+                Next Surprise 🎁
+            </button>
+
+        </div>
+
+        <div class="final-section">
+
+            <h2>একটা সত্যি কথা ❤️</h2>
+
+            <p>
+                তখন আমার আবেগ কাজ করছিল,
+                 বিবেক কাজ করেনি...
+                তাই আবারও বলছি,
+                আমাকে ক্ষমা করে দাও 🥹
+            </p>
+
+            <button class="forgive-btn" onclick="showFinal()">
+                শেষ কথাটা দেখো 💌
+            </button>
+
+            <p id="final-message"></p>
+
+        </div>
+
+        <footer>
+            Made with ❤️ and a little bit of craziness!
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
